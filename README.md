@@ -95,6 +95,7 @@ This list is an overview of the EVM ecosystem from an information security manag
 - [CERtified](https://cer.live/) - Top 100 exchanges by Cybersecurity rating.
 - [Smart Contract Security Registry](https://github.com/ethereum-lists/contracts) - An effort to identify deployed contracts instances given their chain and address, by listing the project they belong to.
 - [Forta](https://docs.forta.network/) - Community-based runtime security network for smart contracts.
+- [EVM L2, Bridge, and Rollup Security Checklist](https://hackerbane.com/research/evm-l2-bridge-and-rollup-security-checklist) - Technical security checklist for auditing L2 rollups, cross-chain bridges, sequencer forced-inclusion paths, and L1-to-L2 message passing.
 
 ## Ecosystem
 - [People to follow on Twitter](https://twitter.com/i/lists/1453086258436128770) - Twitter list to an overview of the web3 ecosystem and security people.
